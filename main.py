@@ -1,0 +1,16 @@
+from lexer_parser import parser
+
+print('Maria Eduarda Lima Rio Branco = 924104506')
+print('Ryan de Paula Oliveira = 924204087')
+parser.parse('IBM("Olá mundo")')
+parser.parse('oioioi("Digite algo")')
+parser.parse('oioioi("Digite algo")')
+parser.parse('ety();')
+parser.parse('oioioi("Digite algo")')
+parser.parse('macro("Digite algo");')
+parser.parse('nit("teste");')
+parser.parse('wer("teste");')
+parser.parse('ici("oioio");')
+parser.parse('IBM("Trabalho para entregar dia 17 de novembro")')
+parser.parse('IBM("Professor ROLFI CINTAS GOMES LUZ")')
+parser.parse('nit("testetesteteste");')

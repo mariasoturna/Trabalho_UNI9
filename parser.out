@@ -1,0 +1,284 @@
+Created by PLY version 3.11 (http://www.dabeaz.com/ply)
+
+Grammar
+
+Rule 0     S' -> stmt
+Rule 1     stmt -> PRINT LPAREN STRING RPAREN
+Rule 2     stmt -> INPUT LPAREN STRING RPAREN
+Rule 3     stmt -> IF LPAREN RPAREN DOISPONTOS
+Rule 4     stmt -> FUNCTION LPAREN STRING RPAREN DOISPONTOS
+Rule 5     stmt -> FOR LPAREN STRING RPAREN DOISPONTOS
+Rule 6     stmt -> DOWHILE LPAREN STRING RPAREN DOISPONTOS
+Rule 7     stmt -> WHILE LPAREN STRING RPAREN DOISPONTOS
+
+Terminals, with rules where they appear
+
+DOISPONTOS           : 3 4 5 6 7
+DOWHILE              : 6
+FOR                  : 5
+FUNCTION             : 4
+IF                   : 3
+INPUT                : 2
+LPAREN               : 1 2 3 4 5 6 7
+PRINT                : 1
+RPAREN               : 1 2 3 4 5 6 7
+STRING               : 1 2 4 5 6 7
+WHILE                : 7
+error                : 
+
+Nonterminals, with rules where they appear
+
+stmt                 : 0
+
+Parsing method: LALR
+
+state 0
+
+    (0) S' -> . stmt
+    (1) stmt -> . PRINT LPAREN STRING RPAREN
+    (2) stmt -> . INPUT LPAREN STRING RPAREN
+    (3) stmt -> . IF LPAREN RPAREN DOISPONTOS
+    (4) stmt -> . FUNCTION LPAREN STRING RPAREN DOISPONTOS
+    (5) stmt -> . FOR LPAREN STRING RPAREN DOISPONTOS
+    (6) stmt -> . DOWHILE LPAREN STRING RPAREN DOISPONTOS
+    (7) stmt -> . WHILE LPAREN STRING RPAREN DOISPONTOS
+
+    PRINT           shift and go to state 2
+    INPUT           shift and go to state 3
+    IF              shift and go to state 4
+    FUNCTION        shift and go to state 5
+    FOR             shift and go to state 6
+    DOWHILE         shift and go to state 7
+    WHILE           shift and go to state 8
+
+    stmt                           shift and go to state 1
+
+state 1
+
+    (0) S' -> stmt .
+
+
+
+state 2
+
+    (1) stmt -> PRINT . LPAREN STRING RPAREN
+
+    LPAREN          shift and go to state 9
+
+
+state 3
+
+    (2) stmt -> INPUT . LPAREN STRING RPAREN
+
+    LPAREN          shift and go to state 10
+
+
+state 4
+
+    (3) stmt -> IF . LPAREN RPAREN DOISPONTOS
+
+    LPAREN          shift and go to state 11
+
+
+state 5
+
+    (4) stmt -> FUNCTION . LPAREN STRING RPAREN DOISPONTOS
+
+    LPAREN          shift and go to state 12
+
+
+state 6
+
+    (5) stmt -> FOR . LPAREN STRING RPAREN DOISPONTOS
+
+    LPAREN          shift and go to state 13
+
+
+state 7
+
+    (6) stmt -> DOWHILE . LPAREN STRING RPAREN DOISPONTOS
+
+    LPAREN          shift and go to state 14
+
+
+state 8
+
+    (7) stmt -> WHILE . LPAREN STRING RPAREN DOISPONTOS
+
+    LPAREN          shift and go to state 15
+
+
+state 9
+
+    (1) stmt -> PRINT LPAREN . STRING RPAREN
+
+    STRING          shift and go to state 16
+
+
+state 10
+
+    (2) stmt -> INPUT LPAREN . STRING RPAREN
+
+    STRING          shift and go to state 17
+
+
+state 11
+
+    (3) stmt -> IF LPAREN . RPAREN DOISPONTOS
+
+    RPAREN          shift and go to state 18
+
+
+state 12
+
+    (4) stmt -> FUNCTION LPAREN . STRING RPAREN DOISPONTOS
+
+    STRING          shift and go to state 19
+
+
+state 13
+
+    (5) stmt -> FOR LPAREN . STRING RPAREN DOISPONTOS
+
+    STRING          shift and go to state 20
+
+
+state 14
+
+    (6) stmt -> DOWHILE LPAREN . STRING RPAREN DOISPONTOS
+
+    STRING          shift and go to state 21
+
+
+state 15
+
+    (7) stmt -> WHILE LPAREN . STRING RPAREN DOISPONTOS
+
+    STRING          shift and go to state 22
+
+
+state 16
+
+    (1) stmt -> PRINT LPAREN STRING . RPAREN
+
+    RPAREN          shift and go to state 23
+
+
+state 17
+
+    (2) stmt -> INPUT LPAREN STRING . RPAREN
+
+    RPAREN          shift and go to state 24
+
+
+state 18
+
+    (3) stmt -> IF LPAREN RPAREN . DOISPONTOS
+
+    DOISPONTOS      shift and go to state 25
+
+
+state 19
+
+    (4) stmt -> FUNCTION LPAREN STRING . RPAREN DOISPONTOS
+
+    RPAREN          shift and go to state 26
+
+
+state 20
+
+    (5) stmt -> FOR LPAREN STRING . RPAREN DOISPONTOS
+
+    RPAREN          shift and go to state 27
+
+
+state 21
+
+    (6) stmt -> DOWHILE LPAREN STRING . RPAREN DOISPONTOS
+
+    RPAREN          shift and go to state 28
+
+
+state 22
+
+    (7) stmt -> WHILE LPAREN STRING . RPAREN DOISPONTOS
+
+    RPAREN          shift and go to state 29
+
+
+state 23
+
+    (1) stmt -> PRINT LPAREN STRING RPAREN .
+
+    $end            reduce using rule 1 (stmt -> PRINT LPAREN STRING RPAREN .)
+
+
+state 24
+
+    (2) stmt -> INPUT LPAREN STRING RPAREN .
+
+    $end            reduce using rule 2 (stmt -> INPUT LPAREN STRING RPAREN .)
+
+
+state 25
+
+    (3) stmt -> IF LPAREN RPAREN DOISPONTOS .
+
+    $end            reduce using rule 3 (stmt -> IF LPAREN RPAREN DOISPONTOS .)
+
+
+state 26
+
+    (4) stmt -> FUNCTION LPAREN STRING RPAREN . DOISPONTOS
+
+    DOISPONTOS      shift and go to state 30
+
+
+state 27
+
+    (5) stmt -> FOR LPAREN STRING RPAREN . DOISPONTOS
+
+    DOISPONTOS      shift and go to state 31
+
+
+state 28
+
+    (6) stmt -> DOWHILE LPAREN STRING RPAREN . DOISPONTOS
+
+    DOISPONTOS      shift and go to state 32
+
+
+state 29
+
+    (7) stmt -> WHILE LPAREN STRING RPAREN . DOISPONTOS
+
+    DOISPONTOS      shift and go to state 33
+
+
+state 30
+
+    (4) stmt -> FUNCTION LPAREN STRING RPAREN DOISPONTOS .
+
+    $end            reduce using rule 4 (stmt -> FUNCTION LPAREN STRING RPAREN DOISPONTOS .)
+
+
+state 31
+
+    (5) stmt -> FOR LPAREN STRING RPAREN DOISPONTOS .
+
+    $end            reduce using rule 5 (stmt -> FOR LPAREN STRING RPAREN DOISPONTOS .)
+
+
+state 32
+
+    (6) stmt -> DOWHILE LPAREN STRING RPAREN DOISPONTOS .
+
+    $end            reduce using rule 6 (stmt -> DOWHILE LPAREN STRING RPAREN DOISPONTOS .)
+
+
+state 33
+
+    (7) stmt -> WHILE LPAREN STRING RPAREN DOISPONTOS .
+
+    $end            reduce using rule 7 (stmt -> WHILE LPAREN STRING RPAREN DOISPONTOS .)
+
